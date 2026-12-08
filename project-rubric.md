@@ -1,7 +1,7 @@
 ## 🧾 **TIÊU CHÍ CHẤM ĐIỂM (Rubric – 100 điểm)**
 
 Lưu ý: 
-- Tất cả ý tưởng cần dựa trên dự án / ý tưởng thực tiễn đã triển khai, các nhóm chỉ dùng chatbot để sinh ý tưởng mà không kiểm chứng sẽ bị trừ 10-20 / 100 điểm .
+- Tất cả ý tưởng/yêu cầu/thiết kế cần dựa trên dự án / ý tưởng thực tiễn đã triển khai, các nhóm chỉ dùng chatbot để sinh nội dung trong đồ án mà không kiểm chứng lại các nội dung này đúng hay sai sẽ bị trừ 10-20 / 100 điểm .
 - Các hình vẽ các em cần vẽ lại bằng draw.io, lucidchart, staruml. Hình vẽ được sinh ra bằng công cụ AI (PlantUML, Mermaid, Gemini, ChatGPT, Claude,....) sẽ bị trừ 50% điểm của các nội dung liên quan.
 - Format của Báo cáo cần thống nhất, các nhóm có phần trình bày không đồng nhất, chỉ gom các nội dung rời rạc của các thành viên sẽ bị trừ 10-20 / 100 điểm.
 
