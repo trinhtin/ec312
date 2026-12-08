@@ -1,5 +1,10 @@
 ## 🧾 **TIÊU CHÍ CHẤM ĐIỂM (Rubric – 100 điểm)**
 
+Lưu ý: 
+- Tất cả ý tưởng cần dựa trên dự án / ý tưởng thực tiễn đã triển khai, các nhóm chỉ dùng chatbot để sinh ý tưởng mà không kiểm chứng sẽ bị trừ 10-20 / 100 điểm .
+- Các hình vẽ các em cần vẽ lại bằng draw.io, lucidchart, staruml. Hình vẽ được sinh ra bằng công cụ AI (PlantUML, Mermaid, Gemini, ChatGPT, Claude,....) sẽ bị trừ 50% điểm của các nội dung liên quan.
+- Format của Báo cáo cần thống nhất, các nhóm có phần trình bày không đồng nhất, chỉ gom các nội dung rời rạc của các thành viên sẽ bị trừ 10-20 / 100 điểm.
+
 | **STT** | **Tiêu chí đánh giá**                                               | **Mô tả chi tiết**                                                                                                                                                                                                                               | **Tỷ lệ (%)** |
 | ------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------- |
 | **1**   | **Xác định và phân tích yêu cầu (Requirements Analysis)**           | - Khảo sát hiện trạng các giải pháp có trên thị trường.<br>- Xác định đúng yêu cầu chức năng (FR) và phi chức năng (NFR).<br>- Xây dựng biểu đồ Use Case tổng quát và bảng mô tả chi tiết cho từng Use Case.<br>- Có khảo sát nhu cầu thực tế hoặc đối tượng sử dụng.<br><br>Ghi chú: Tiêu chí này các nhóm chỉ dùng Chatbot, không kiểm chứng lại sẽ bị trừ 10-15%.                                      | **20%**       |
